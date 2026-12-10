@@ -31,7 +31,7 @@
   --accent-gold: #ff9f1c;
   --accent-gold-bright: #ffb52e;
   --text-main: #f4f5f6;
-  --text-muted: #8d949d;
+  --text-muted: #aab1bb;
   --border-light: rgba(76,140,255,.26);
   --radius-lg: 24px;
   --radius-md: 16px;
@@ -74,7 +74,7 @@ body::before {
 }
 
 button, input, select { font-family: 'Poppins', sans-serif; }
-button { cursor: pointer; -webkit-tap-highlight-color: transparent; transition: all .2s ease; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; transition: transform .15s ease, filter .2s ease, background-color .2s ease, border-color .2s ease; }
 button:focus-visible, input:focus-visible, select:focus-visible {
   outline: 2px solid var(--accent-gold);
   outline-offset: 3px;
@@ -128,9 +128,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   border-radius: var(--radius-lg);
   background: linear-gradient(145deg, rgba(17,24,46,.97), rgba(7,10,22,.98) 70%);
   border: 1px solid var(--border-light);
-  box-shadow: 0 30px 90px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.055);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 20px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.055);
   animation: premium-rise .3s ease-out both;
 }
 
@@ -173,8 +171,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 .hero-subtitle, .hero-small-subtitle {
   margin: 11px 0 0;
   color: var(--text-muted);
-  font-size: 10px;
-  letter-spacing: .22em;
+  font-size: 11px;
+  letter-spacing: .18em;
   text-transform: uppercase;
 }
 
@@ -189,8 +187,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   margin: 0 auto 27px;
   max-width: 360px;
   color: var(--text-muted);
-  font-size: 13px;
-  line-height: 1.85;
+  font-size: 11px;
+  line-height: 1.8;
 }
 
 /* Buttons */
@@ -202,9 +200,9 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   padding: 14px 18px;
   color: #fff;
   background: linear-gradient(135deg, #2f7bff 0%, #7c4dff 52%, #ff8a1f 100%);
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: .1em;
+  letter-spacing: .08em;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -222,8 +220,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   border-radius: 12px;
   background: rgba(255,255,255,.02);
   border: 1px solid rgba(59,130,246,.25);
-  color: #7fc8ff;
-  font-size: 12px;
+  color: #8fd0ff;
+  font-size: 11px;
   font-weight: 600;
   display: flex;
   align-items: center;
@@ -247,7 +245,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 ========================================================= */
 .access-header { text-align: center; margin-bottom: 24px; }
 .access-header h2 { margin: 0; color: var(--accent-blue); font-size: 27px; font-weight: 700; letter-spacing: -.02em; }
-.access-header p { margin: 7px 0 0; color: var(--text-muted); font-size: 12px; }
+.access-header p { margin: 7px 0 0; color: var(--text-muted); font-size: 11px; }
 
 .access-option {
   width: 100%;
@@ -277,8 +275,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   border: 1px solid rgba(59,130,246,.22);
 }
 .option-text { flex: 1; }
-.option-title { display: block; color: var(--accent-blue); font-size: 13px; font-weight: 700; letter-spacing: .05em; }
-.option-description { display: block; margin-top: 4px; color: #9a9fa6; font-size: 11px; }
+.option-title { display: block; color: var(--accent-blue); font-size: 12px; font-weight: 700; letter-spacing: .05em; }
+.option-description { display: block; margin-top: 4px; color: #b4bac3; font-size: 11px; }
 .option-arrow { color: var(--accent-gold); font-size: 22px; font-weight: 300; }
 
 /* =========================================================
@@ -311,15 +309,15 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   color: var(--accent-gold-bright);
   background: rgba(255,159,28,.08);
   border: 1px solid rgba(255,159,28,.3);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: .15em;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
 
 .match-header { text-align: center; padding: 18px 0 5px; }
 .country { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: var(--accent-gold); letter-spacing: .04em; }
-.league { margin: 0; font-size: 10px; color: #9298a0; letter-spacing: .13em; text-transform: uppercase; }
+.league { margin: 0; font-size: 11px; color: #b0b6bf; letter-spacing: .1em; text-transform: uppercase; }
 .teams {
   margin: 15px 0 0;
   font-size: clamp(20px, 4.6vw, 26px);
@@ -339,7 +337,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   background: radial-gradient(ellipse at 50% 0%, rgba(47,123,255,.22), transparent 75%), linear-gradient(145deg, rgba(124,77,255,.10), rgba(255,159,28,.05));
   border: 1px solid rgba(59,130,246,.35);
 }
-.market { font-size: 9px; letter-spacing: .19em; text-transform: uppercase; color: #8fb4e8; margin-bottom: 8px; }
+.market { font-size: 11px; letter-spacing: .15em; text-transform: uppercase; color: #8fb4e8; margin-bottom: 8px; }
 .prediction {
   font-size: clamp(36px, 8vw, 46px);
   line-height: 1;
@@ -350,14 +348,14 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 }
 
 .match-info { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: 20px; }
-.date { margin: 0; font-size: 12px; color: #b2b7bd; }
-.countdown { margin: 0; color: var(--accent-gold); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 5px;}
+.date { margin: 0; font-size: 11px; color: #c8cdd4; }
+.countdown { margin: 0; color: var(--accent-gold); font-size: 11px; font-weight: 500; font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 5px;}
 
 /* =========================================================
    FORMS & INPUTS
 ========================================================= */
 .form-group { margin-bottom: 15px; text-align: left; }
-.form-label { display: block; margin-bottom: 6px; color: #9db8e6; font-size: 10px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.form-label { display: block; margin-bottom: 6px; color: #a9c2ea; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .form-input, select, #vipPasswordInput {
   width: 100%;
   height: 48px;
@@ -367,19 +365,19 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   outline: none;
   background: #070b19;
   color: #f4f5f6;
-  font-size: 13px;
-  transition: all .2s ease;
+  font-size: 16px;
+  transition: border-color .2s ease, box-shadow .2s ease;
 }
 .form-input:focus, select:focus, #vipPasswordInput:focus {
   border-color: rgba(59,130,246,.7);
   box-shadow: 0 0 0 4px rgba(59,130,246,.075);
 }
-#vipPasswordInput { text-align: center; letter-spacing: .1em; font-size: 14px; }
+#vipPasswordInput { text-align: center; letter-spacing: .1em; font-size: 16px; }
 
 .error-msg {
   display: none;
   margin-top: 12px;
-  color: #ff6262;
+  color: #ff7a7a;
   font-size: 11px;
   line-height: 1.5;
 }
@@ -395,19 +393,19 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   background: rgba(59,130,246,.05);
   border: 1px solid rgba(59,130,246,.2);
 }
-.mpesa-title { margin-bottom: 15px; text-align: center; color: var(--accent-gold-bright); font-size: 12px; font-weight: 700; letter-spacing: .1em; display: flex; align-items: center; justify-content: center; gap: 6px;}
-.step-row { display: flex; align-items: flex-start; gap: 12px; margin: 12px 0; font-size: 12px; line-height: 1.6; color: #c0c4c9; }
-.step-num { flex: none; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: linear-gradient(135deg, #4cc3ff, #2f7bff); color: #000; font-size: 10px; font-weight: 800; }
+.mpesa-title { margin-bottom: 15px; text-align: center; color: var(--accent-gold-bright); font-size: 11px; font-weight: 700; letter-spacing: .08em; display: flex; align-items: center; justify-content: center; gap: 6px;}
+.step-row { display: flex; align-items: flex-start; gap: 12px; margin: 14px 0; font-size: 11px; line-height: 1.6; color: #d4d8de; }
+.step-num { flex: none; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: linear-gradient(135deg, #4cc3ff, #2f7bff); color: #000; font-size: 11px; font-weight: 800; }
 .step-text { flex: 1; }
 .highlight { color: var(--accent-gold-bright); font-weight: 700; }
 
 .copy-btn {
-  min-height: 26px; padding: 3px 10px; margin-left: 6px;
+  min-height: 32px; padding: 4px 12px; margin-left: 6px;
   border-radius: 6px;
   background: rgba(255,159,28,.1);
   border: 1px solid rgba(255,159,28,.4);
   color: var(--accent-gold);
-  font-size: 10px; font-weight: 600;
+  font-size: 11px; font-weight: 600;
 }
 .copy-btn:hover { background: rgba(255,159,28,.2); }
 
@@ -445,8 +443,8 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   border-top: 1px solid rgba(76,140,255,.2);
 }
 .pick-row:first-child { border-top: 0; }
-.pick-match { flex: 1; font-size: 14px; font-weight: 600; color: #f4f5f6; line-height: 1.4; }
-.pick-sel { font-size: 14px; font-weight: 800; color: #ffa62b; white-space: nowrap;
+.pick-match { flex: 1; font-size: 12px; font-weight: 600; color: #f4f5f6; line-height: 1.4; }
+.pick-sel { font-size: 12px; font-weight: 800; color: #ffa62b; white-space: nowrap;
   text-shadow: 0 0 18px rgba(255,159,28,.3); }
 .pick-edit {
   padding: 12px; margin-bottom: 10px; border-radius: 14px;
@@ -463,6 +461,11 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 </style>
 
 <!-- PWA -->
+<link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://vip-match-hub-default-rtdb.firebaseio.com" crossorigin>
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js">
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/12.2.1/firebase-database.js">
+<link rel="modulepreload" href="https://www.gstatic.com/firebasejs/12.2.1/firebase-auth.js">
 <link rel="manifest" href="/manifest.json">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -473,6 +476,32 @@ button:focus-visible, input:focus-visible, select:focus-visible {
 #installBtn{display:none;position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9999;
   padding:11px 18px;border:0;border-radius:999px;font:600 13px 'Poppins',sans-serif;color:#060914;
   background:linear-gradient(135deg,#ffb52e,#ff9f1c);box-shadow:0 6px 20px rgba(255,159,28,.35);cursor:pointer}
+
+/* ---- Side menu (3-line button) ---- */
+#menuBtn{position:fixed;left:12px;top:calc(10px + env(safe-area-inset-top,0px));z-index:9000;width:44px;height:44px;
+  display:flex;align-items:center;justify-content:center;border-radius:12px;
+  background:rgba(11,17,36,.92);border:1px solid rgba(76,140,255,.35);box-shadow:0 6px 20px rgba(0,0,0,.4);cursor:pointer}
+#menuBtn span,#menuBtn span::before,#menuBtn span::after{display:block;width:20px;height:2px;border-radius:2px;background:#ffb52e;content:"";position:relative}
+#menuBtn span::before{position:absolute;top:-7px;left:0}
+#menuBtn span::after{position:absolute;top:7px;left:0}
+#menuOverlay{position:fixed;inset:0;z-index:9001;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .25s}
+#menuDrawer{position:fixed;top:0;left:0;bottom:0;z-index:9002;width:min(78vw,300px);
+  padding:calc(24px + env(safe-area-inset-top,0px)) 16px 24px;
+  background:linear-gradient(160deg,#111a33,#060914 75%);border-right:1px solid rgba(76,140,255,.3);
+  box-shadow:12px 0 40px rgba(0,0,0,.6);transform:translateX(-102%);transition:transform .25s ease}
+body.menu-open #menuOverlay{opacity:1;pointer-events:auto}
+body.menu-open #menuDrawer{transform:none}
+.menu-title{margin:4px 6px 18px;color:#aab1bb;font-size:11px;letter-spacing:.2em;font-weight:600}
+.menu-item{width:100%;display:flex;align-items:center;gap:12px;margin:6px 0;padding:15px 14px;border-radius:12px;
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);color:#f4f5f6;font:600 12px 'Poppins',sans-serif;text-align:left;cursor:pointer}
+.menu-item:active{background:rgba(59,130,246,.12);border-color:rgba(59,130,246,.45)}
+.menu-item svg{width:20px;height:20px;flex:none;stroke:#4cc3ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#mpesaSection,#errorMsg{animation:premium-rise .25s ease-out both}
+#vipPasswordPage{align-items:flex-start}
+#vipPasswordPage .gate-card{margin-top:2vh}
+/* keep page content clear of the menu button */
+#landingPage,#accessPage,#vipPasswordPage,#adminPage{padding-top:66px}
+.wrap{padding-top:calc(66px + env(safe-area-inset-top,0px))}
 </style>
 </head>
 
@@ -514,17 +543,6 @@ button:focus-visible, input:focus-visible, select:focus-visible {
       <div class="option-text">
         <span class="option-title">VIP SECTION</span>
         <span class="option-description">Access exclusive match predictions</span>
-      </div>
-      <div class="option-arrow">›</div>
-    </button>
-
-    <button class="access-option" onclick="openAdmin()">
-      <div class="option-icon">
-        <svg class="icon icon-blue" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-      </div>
-      <div class="option-text">
-        <span class="option-title">ADMINISTRATOR</span>
-        <span class="option-description">Manage VIP matches and settings</span>
       </div>
       <div class="option-arrow">›</div>
     </button>
@@ -760,6 +778,7 @@ const db = getDatabase(app);
 const auth = getAuth(app);
 
 let currentVipPassword = '2026';
+let configLoaded = false;
 let countdownTimer = null;
 
 const pages = ['landingPage', 'accessPage', 'vipPasswordPage', 'vipContent', 'adminPage'];
@@ -791,11 +810,30 @@ window.openVip = async()=>{
   showPage('vipPasswordPage');
 };
 
-window.openAdmin = ()=>{ showPage('adminPage'); };
+window.openAdmin = async()=>{
+  // Always require the admin password: end any saved login before showing the admin page.
+  try{ await signOut(auth); }catch(e){}
+  const pw = document.getElementById('adminPassword');
+  if(pw) pw.value = '';
+  const err = document.getElementById('adminLoginError');
+  if(err) err.style.display = 'none';
+  showPage('adminPage');
+};
 
 window.checkPassword = async()=>{
   const input = document.getElementById('vipPasswordInput');
+  const btn = document.querySelector('#passwordSection .gold-btn');
   const entered = input.value.trim();
+  if(btn && btn.dataset.busy === '1') return;
+
+  // The real password is fetched from Firebase on page load. If it has not arrived yet,
+  // wait for it instead of wrongly comparing against the default.
+  if(!configLoaded){
+    const original = btn ? btn.innerHTML : '';
+    if(btn){ btn.dataset.busy = '1'; btn.textContent = 'CHECKING...'; }
+    await Promise.race([configReady, new Promise(r=>setTimeout(r, 8000))]);
+    if(btn){ btn.innerHTML = original; btn.dataset.busy = ''; }
+  }
 
   if(entered && entered === currentVipPassword){
     sessionStorage.setItem('vip_authenticated', 'true');
@@ -808,6 +846,11 @@ window.checkPassword = async()=>{
     document.getElementById('mpesaSection').style.display = 'block';
   }
 };
+
+// Enter / Go on the keyboard submits
+document.getElementById('vipPasswordInput').addEventListener('keydown', e=>{
+  if(e.key === 'Enter'){ e.preventDefault(); window.checkPassword(); }
+});
 
 window.resetPasswordForm = ()=>{
   document.getElementById('errorMsg').style.display = 'none';
@@ -833,6 +876,7 @@ async function loadVipConfig(){
       }
     }
   }catch(error){ console.error('Config loading error:', error); }
+  finally{ configLoaded = true; }
 }
 
 async function loadVipMatch(){
@@ -1094,10 +1138,24 @@ window.save = async()=>{
   }
 };
 
-loadVipConfig();
+const configReady = loadVipConfig();
 </script>
 
 
+<button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><span></span></button>
+<div id="menuOverlay"></div>
+<nav id="menuDrawer" aria-label="Menu">
+  <div class="menu-title">MENU</div>
+  <button class="menu-item" type="button" data-go="showAccess">
+    <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h14V10"></path></svg>Home
+  </button>
+  <button class="menu-item" type="button" data-go="openVip">
+    <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>VIP Section
+  </button>
+  <button class="menu-item" type="button" data-go="openAdmin">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg>Administrator
+  </button>
+</nav>
 <button id="installBtn" type="button">Install App</button>
 <script>
 if('serviceWorker' in navigator){
@@ -1115,6 +1173,37 @@ installBtn.addEventListener('click',async()=>{
   deferredInstall=null; installBtn.style.display='none';
 });
 window.addEventListener('appinstalled',()=>{installBtn.style.display='none';});
+
+// Side menu
+(function(){
+  const btn=document.getElementById('menuBtn');
+  const setOpen=o=>{document.body.classList.toggle('menu-open',o);btn.setAttribute('aria-expanded',o);};
+  btn.addEventListener('click',()=>setOpen(!document.body.classList.contains('menu-open')));
+  document.getElementById('menuOverlay').addEventListener('click',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+  document.querySelectorAll('#menuDrawer .menu-item').forEach(b=>{
+    b.addEventListener('click',()=>{
+      setOpen(false);
+      const fn=window[b.dataset.go];
+      if(typeof fn==='function') fn();
+    });
+  });
+})();
+
+// Hidden admin entry: open the site with #admin, or tap the trophy icon on the access screen 5 times quickly.
+function goAdmin(){ if(window.openAdmin) window.openAdmin(); }
+window.addEventListener('load',()=>{ if(location.hash==='#admin') goAdmin(); });
+window.addEventListener('hashchange',()=>{ if(location.hash==='#admin') goAdmin(); });
+(function(){
+  const icon=document.querySelector('#accessPage .hero-small');
+  if(!icon) return;
+  let taps=0, timer=null;
+  icon.addEventListener('click',()=>{
+    taps++; clearTimeout(timer);
+    timer=setTimeout(()=>{taps=0;},2500);
+    if(taps>=5){ taps=0; goAdmin(); }
+  });
+})();
 </script>
 
 </body>
